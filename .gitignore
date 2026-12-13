@@ -1,0 +1,20 @@
+# colcon / ROS 2
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Data and weights (keep them out of git; link to a release or drive instead)
+*.pt
+*.pth
+*.onnx
+*.ckpt
+rosbag*/
+*.db3
+*.mcap
+# Secrets and OS files
+.env
+.DS_Store
